@@ -24,7 +24,30 @@
    replacement programmers were horrified at the thought that they would deploy
    the new systems since they didn't have the same functionality as the old
    systems.
-5. 
-6.
+5. Code rot it the degrading of code as time moves on due to the code not being
+   updated. This happens because of rigidity, fragility, inseparability, and
+   opacity. Rigidity is the tendency of a system to resist change, the system is
+   rigid when it requires many changes throughout the code in order to fix a bug
+   or add something new. For example you could know exactly where a bug is, but
+   if you change one module then you break another module, and this keeps
+   happening in a loop as you go through every module to fix issue after issue.
+   Fragility is when a system malfunctions in many unpredictble ways after a
+   single simple change is made, a system is fragile when the repair of a bug or
+   feature causes errors in many other parts in the system that have no
+   connection with the part that was changed. For example, in a telephone line
+   system a string can be changed at its initialization, and hundreds of
+   customer systems broke. Inseparability is when a system that has parts that
+   can be profitably used in another system cannot be separated from the
+   original system, the parts of the original system cannot be independently
+   resued in a different system. For example, using a colleagues module for
+   doing something you need, can have an attached extra code that has to come
+   with the parts you need in order to work, so it's better to just make your
+   own module. Opacity is when a system is so structured that no matter what you
+   do the codes original purpose cannot change, a system is opaque when reading
+   the code tells little to nothing of what the code does. Opaque code is hard
+   to read, hard to change, and hard to understand, so it's better to just not
+   use that code for something else. In all, code rot happens because the
+   programmers ruin it, they make the mess as code is rushed.
+6. The irony that Uncle Bob is telling us about needing to "go fast"
 7.
 8.
