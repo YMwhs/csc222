@@ -14,8 +14,17 @@
    they realize how things are done, so they take in the behaviors of the old
    developers and the mess continues to grow. Also as new staff are hired the
    company just starts losing more money instead of increasing productivity.
-4.
-5.
+4. The Big Redesign in the Sky happens because companies need a solution to the
+   productivity and financial loss in projects as time goes on, so they look at the
+   programmers for ideas. The Big Redesign failed because they're spending their
+   time trying to figure out what the old systems do and repartition the code to
+   make it cleaner and better. Also as the programmers picked to redesign got to
+   where the old system was in redesiging, the programmers still coding have
+   already moved on, so it was a long chase to redesign. In the end, the
+   replacement programmers were horrified at the thought that they would deploy
+   the new systems since they didn't have the same functionality as the old
+   systems.
+5. 
 6.
 7.
 8.
