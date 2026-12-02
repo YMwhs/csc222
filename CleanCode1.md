@@ -8,7 +8,12 @@
    make strict due dates and promises due to the productivity at the start, but
    as the productivity goes down, managers have to break promises and employees
    are working overtime for the same productivity results.
-3.
+3. Brooks Law states that adding manpower to a late software project makes it
+   later. It applies to the productivity trap because nobody is teaching the new
+   people, the more they read the old code that was made prior to them, the more
+   they realize how things are done, so they take in the behaviors of the old
+   developers and the mess continues to grow. Also as new staff are hired the
+   company just starts losing more money instead of increasing productivity.
 4.
 5.
 6.
