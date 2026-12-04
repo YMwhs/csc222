@@ -60,5 +60,8 @@
    should be simple and direct, clean code should read like well writen pro's.
    Michael Feathers says that clean code should look like it has been written by
    someone who cares. Ward Cunningham believes that you know when your reading
-   clean code when what you read is what you expected.
+   clean code when what you read is what you expected. Curly's Law relates to
+   the previous question because Curly's Law refers to a principle that says a
+   piece of code should focus on one thing, which relates to how code with a
+   single purpose is easier to read and understand that becomes clean code.
 8.
