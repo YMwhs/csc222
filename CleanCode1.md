@@ -58,4 +58,6 @@
 7. Bjarne Stroustrup says that clean code should be elegant and efficient, doing
    1 thing and taking very few CPU cycles. Grady Booch believes that clean code
    should be simple and direct, clean code should read like well writen pro's.
+   Michael Feathers says that clean code should look like it has been written by
+   someone who cares.
 8.
