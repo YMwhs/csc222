@@ -48,6 +48,12 @@
    to read, hard to change, and hard to understand, so it's better to just not
    use that code for something else. In all, code rot happens because the
    programmers ruin it, they make the mess as code is rushed.
-6. The irony that Uncle Bob is telling us about needing to "go fast"
+6. The irony that Uncle Bob is telling us about needing to "go fast" is that the
+   only way to go fast is to keep the code clean, however if your keeping the
+   code clean you would have to take more time to clean it. He says this because
+   if you don't clean the code you will have much more problems and code rot
+   with it later. This is hard for programmers to do because they feel very
+   pressured to meet deadlines so skipping cleaning the code takes up less time
+   so they can get their task done, even if it can cause problems later.
 7.
 8.
