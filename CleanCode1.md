@@ -55,5 +55,6 @@
    with it later. This is hard for programmers to do because they feel very
    pressured to meet deadlines so skipping cleaning the code takes up less time
    so they can get their task done, even if it can cause problems later.
-7.
+7. Bjarne Stroustrup says that clean code should be elegant and efficient, doing
+   1 thing and taking very few CPU cycles.
 8.
