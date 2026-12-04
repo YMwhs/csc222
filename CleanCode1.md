@@ -64,4 +64,7 @@
    the previous question because Curly's Law refers to a principle that says a
    piece of code should focus on one thing, which relates to how code with a
    single purpose is easier to read and understand that becomes clean code.
-8.
+8. The Boy Scott Rule is to leave your code cleaner and better than how you
+   found it. I believe that Uncle Bob ends with this rule because it encourages
+   the programmers to improve their code and clean it in order to prevent code
+   rot that will hinder them in the future.
