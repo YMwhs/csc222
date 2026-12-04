@@ -56,5 +56,6 @@
    pressured to meet deadlines so skipping cleaning the code takes up less time
    so they can get their task done, even if it can cause problems later.
 7. Bjarne Stroustrup says that clean code should be elegant and efficient, doing
-   1 thing and taking very few CPU cycles.
+   1 thing and taking very few CPU cycles. Grady Booch believes that clean code
+   should be simple and direct, clean code should read like well writen pro's.
 8.
