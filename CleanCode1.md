@@ -59,5 +59,6 @@
    1 thing and taking very few CPU cycles. Grady Booch believes that clean code
    should be simple and direct, clean code should read like well writen pro's.
    Michael Feathers says that clean code should look like it has been written by
-   someone who cares.
+   someone who cares. Ward Cunningham believes that you know when your reading
+   clean code when what you read is what you expected.
 8.
