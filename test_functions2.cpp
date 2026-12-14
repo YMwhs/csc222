@@ -4,7 +4,7 @@
 #include <doctest.h>
 #include "Fraction.h"
 
-// Exercise 9: Addition
+// Exercise 9
 TEST_CASE("Test Fraction addition") {
     Fraction f1(1, 2);
     Fraction f2(1, 3);
@@ -14,7 +14,6 @@ TEST_CASE("Test Fraction addition") {
     CHECK(result.to_string() == "5/6");
 }
 
-// Exercise 9: Subtraction
 TEST_CASE("Test Fraction subtraction") {
     Fraction f1(1, 2);
     Fraction f2(1, 3);
@@ -24,7 +23,6 @@ TEST_CASE("Test Fraction subtraction") {
     CHECK(result.to_string() == "1/6");
 }
 
-// Exercise 9: Multiplication
 TEST_CASE("Test Fraction multiplication") {
     Fraction f1(1, 2);
     Fraction f2(1, 3);
@@ -34,7 +32,6 @@ TEST_CASE("Test Fraction multiplication") {
     CHECK(result.to_string() == "1/6");
 }
 
-// Exercise 9: Division
 TEST_CASE("Test Fraction division") {
     Fraction f1(1, 2);
     Fraction f2(1, 3);

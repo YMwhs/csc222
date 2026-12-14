@@ -5,13 +5,12 @@
 #include <stdexcept>
 #include <string>
 
-// Exercise 1: Default constructor
+// Exercise 1
 Fraction::Fraction() {
     numerator = 0;
     denominator = 1;
 }
 
-// Exercise 1: Two-number constructor
 Fraction::Fraction(int numerator, int denominator) {
     if (denominator == 0) {
         throw std::invalid_argument("Denominator cannot be zero");
@@ -23,7 +22,7 @@ Fraction::Fraction(int numerator, int denominator) {
     reduce();
 }
 
-// Exercise 2 and 7: String constructor
+// Excercise 2
 Fraction::Fraction(const std::string& value) {
     std::size_t slash = value.find('/');
 
@@ -43,7 +42,7 @@ Fraction::Fraction(const std::string& value) {
     reduce();
 }
 
-// Exercise 3 and 5: Convert Fraction to string
+// Excercise 3
 std::string Fraction::to_string() const {
     if (denominator == 1) {
         return std::to_string(numerator);
@@ -53,7 +52,7 @@ std::string Fraction::to_string() const {
            std::to_string(denominator);
 }
 
-// Exercise 4: Greatest Common Divisor
+// Exercise 4
 int gcd(int a, int b) {
     a = std::abs(a);
     b = std::abs(b);
@@ -67,7 +66,6 @@ int gcd(int a, int b) {
     return a;
 }
 
-// Exercise 4: Reduce fractions
 void Fraction::reduce() {
     if (denominator < 0) {
         numerator = -numerator;
@@ -82,13 +80,13 @@ void Fraction::reduce() {
     }
 }
 
-// Exercise 6: Integer constructor
+// Excercise 6
 Fraction::Fraction(int whole_number) {
     numerator = whole_number;
     denominator = 1;
 }
 
-// Exercise 8: Comparison operators
+// Exercise 8
 bool Fraction::operator==(const Fraction& other) const {
     return (long long)numerator * other.denominator ==
            (long long)other.numerator * denominator;
@@ -116,7 +114,7 @@ bool Fraction::operator!=(const Fraction& other) const {
     return !(*this == other);
 }
 
-// Exercise 9: Addition
+// Exercise 9
 Fraction Fraction::operator+(const Fraction& other) const {
     int new_numerator =
         numerator * other.denominator +
@@ -128,7 +126,7 @@ Fraction Fraction::operator+(const Fraction& other) const {
     return Fraction(new_numerator, new_denominator);
 }
 
-// Exercise 9: Subtraction
+// Exercise 9
 Fraction Fraction::operator-(const Fraction& other) const {
     int new_numerator =
         numerator * other.denominator -
@@ -140,7 +138,6 @@ Fraction Fraction::operator-(const Fraction& other) const {
     return Fraction(new_numerator, new_denominator);
 }
 
-// Exercise 9: Multiplication
 Fraction Fraction::operator*(const Fraction& other) const {
     return Fraction(
         numerator * other.numerator,
@@ -148,7 +145,6 @@ Fraction Fraction::operator*(const Fraction& other) const {
     );
 }
 
-// Exercise 9: Division
 Fraction Fraction::operator/(const Fraction& other) const {
     if (other.numerator == 0) {
         throw std::invalid_argument("Cannot divide by zero");
