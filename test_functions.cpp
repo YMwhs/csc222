@@ -5,7 +5,7 @@ using namespace std;
 
 void Time::print()
 {
-    cout << hour << ":" << minute << ":" << second << endl;
+    cout << t1  << ":" << t2 << ":" << t3 << endl;
 }
 
 TEST_CASE("Test can create and render Times") {
