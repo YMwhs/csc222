@@ -1,10 +1,8 @@
-# Recursive variables use =
-one = one${later_variable}
-# Simple variable use :=
-two := two ${later_variable}
-
-later_variable = later
-
+one = hello
+two ?= will be set
 all:
+	echo hi
 	echo $(one)
 	echo $(two)
+.PHONY: clean
+	
