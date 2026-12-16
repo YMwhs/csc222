@@ -6,15 +6,15 @@ SRCS = $(wildcard *.cpp)
 OBJS = $(SRCS:.cpp=.o)
 
 $(TARGET): $(OBJS)
-$(CXX) $(OBJS) -o $@
+	$(CXX) $(OBJS) -o $@
 
-$.o: %.cpp calculator.h
-$(CXX) $(CXXFLAGS) -c $< -o $@
+%.o: %.cpp calculator.h
+	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 .PHONY: clean run
 
-runs: $(TARGET)
-./$(TARGET)
+run: $(TARGET)
+	./$(TARGET)
 
 clean:
-rm -f $(OBJS) $(TARGET)
+	rm -f $(OBJS) $(TARGET)
