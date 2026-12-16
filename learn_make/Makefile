@@ -1,8 +1,10 @@
-foo = ook
+bar = 
+foo = $(bar)
 
 all:
-ifeq ($(foo), ok)
-	echo "foo equals ok"
-else
-	echo "nope"
+ifdef foo
+	echo "Foo is defined"
+endif
+ifndef bar
+	echo "but bar is not"
 endif
