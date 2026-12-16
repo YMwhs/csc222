@@ -1,6 +1,8 @@
-all: one = cool
+foo = ook
 
 all:
-	echo one is defined: $(one)
-other:
-	echo one is nothing: $(one)
+ifeq ($(foo), ok)
+	echo "foo equals ok"
+else
+	echo "nope"
+endif
