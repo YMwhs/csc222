@@ -1,13 +1,10 @@
-# export all variables thing
-.EXPORT_ALL_VARIABLES:
-	new_contents = "hello:\n\techno \$$(cooly)"
-	cooly = "The subdirectory can see me!"
+# Recursive variables use =
+one = one${later_variable}
+# Simple variable use :=
+two := two ${later_variable}
+
+later_variable = later
+
 all:
-	mkdir -p subdir
-	printf $(new_contents) | sed -e 's/^ //' > subdir/makefile
-	@echo "---MAKEFILE CONTENTS---"
-	@cd subdir && cat makefile
-	@echo "---END MAKEFILE CONTENTS---"
-	cd subdir && $(MAKE)
-clean:
-	rm -rf subdir
+	echo $(one)
+	echo $(two)
