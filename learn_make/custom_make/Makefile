@@ -11,7 +11,10 @@ $(CXX) $(OBJS) -o $@
 $.o: %.cpp calculator.h
 $(CXX) $(CXXFLAGS) -c $< -o $@
 
+.PHONY: clean run
+
 runs: $(TARGET)
 ./$(TARGET)
 
-
+clean:
+rm -f $(OBJS) $(TARGET)
