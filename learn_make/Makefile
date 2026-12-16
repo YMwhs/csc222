@@ -1,7 +1,12 @@
-# list of commands and define, overrriding variables that come from the command
-# line you can use ovverrtide
-override option_one = did_override
-option_two = not_override
+one = export blah = "I was set!"; echo $$blah
+
+define two
+export blah="I was set!"
+echo $$blah
+endef
+
 all:
-	echo $(option_one)
-	echo $(option_two)
+	@echo "This prints I was set"
+	@$(one)
+	@echo "This does not print i was set"
+	@$(two)
