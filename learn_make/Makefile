@@ -1,14 +1,15 @@
-thing_right := $(wildcard "*.o")
-all: one two three four
-
-# Fails, because  $thing_wrong is in the string "*.o"
-one: $(thing_wrong)
-
-# stays as *.o since there is no files to match
-two: *.o
-
-# works (does nothing)
-three: $(thing_right)
-
-# same as the 3rd rule just without variable
-four: $(wildcard *.o)
+hey: one two
+	# outputs hey because its the targets name
+	echo $@
+	# outptus the prerequisites
+	echo $?
+	# outputs the FIRST prerequistie
+	echo $<
+	
+	touch hey
+one:
+	touch one
+two:
+	touch two
+clean:
+	rm -f hey one two
