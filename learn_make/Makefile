@@ -1,8 +1,13 @@
-# you need to export variables to have them run in shell
-one = this will only run locally
-export two = we can run subcommands
+# export all variables thing
+.EXPORT_ALL_VARIABLES:
+	new_contents = "hello:\n\techno \$$(cooly)"
+	cooly = "The subdirectory can see me!"
 all:
-	@echo $(one)
-	@echo $$one
-	@echo $(two)
-	@echo $$two
+	mkdir -p subdir
+	printf $(new_contents) | sed -e 's/^ //' > subdir/makefile
+	@echo "---MAKEFILE CONTENTS---"
+	@cd subdir && cat makefile
+	@echo "---END MAKEFILE CONTENTS---"
+	cd subdir && $(MAKE)
+clean:
+	rm -rf subdir
