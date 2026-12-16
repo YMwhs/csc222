@@ -1,8 +1,10 @@
-# Double colons arent really used but allow for multiple rules on the same
-# target
-all: blah
-
-blah::
-	echo "hello"
-blah::
-	echo "hello again"
+# commands can also be executed
+all:
+	# run in a new shell
+	cd ..
+	echo 'pwd'
+	# cd affects the next line because they're on the same line
+	cd ..;echo 'pwd'
+	#same as above
+	cd ..; \
+	echo 'pwd'
