@@ -1,12 +1,20 @@
-objects = foo.o bar.o all.o
-all: $(objects)
-	$(CC) $^ -o all
-# the syntax for statis is targets: target pattern: prereq pattern
-$(objects): %.o: %.c
-	$(CC) -c $^ -o $@
-all.c:
-	echo "int main() { return 0; }" > all.c
-%.c:
+obj_files = foo.result bar.o lose.c
+src_files = foo.raw bar.c lose.c
+all: $(obj_files)
+	# hpony will prevent implicit rules from trying to buidl all since the
+	# prereqs are .o
+.PHONY: all
+
+# all .o files depend on .c files
+$(filter %.o,$(obj_files)): %.o: %,c
+	echo "target: $@ prereq: $<"
+
+# result files depend on raw files
+$(filter %.result,$(obj_files)): %.result: %.raw
+	echo "target: $@ prereq: $<"
+
+%.c %.raw:
 	touch $@
+
 clean:
-	rm -f *.c *.o all
+	rm -f $(src_files)
