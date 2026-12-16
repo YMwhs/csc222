@@ -1,6 +1,10 @@
-make_var = I am a make variable
-# if you want a string with a dollar sign you use $$ to use a shell variable in
-# bash or sh
-all:
-	sh_var='I am a shell variable'; echo $$sh_var
-	echo $(make_var)
+# error handling: -k when running to continue running even if it errors, -
+# before a command to suppress the error, -i to make this happen for every
+# command
+new_contents = "hello:\n\ttouch inside_file"
+all: 
+	mkdir -p subdir
+	printf $(new_contents) | sed -e 's/^ //' > subdir/makefile
+	cd subdir && $(MAKE)
+clean:
+	rm -rf subdir
