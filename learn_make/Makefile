@@ -1,8 +1,8 @@
-one = hello
-two ?= will be set
+with_spaces = hello #with spaces has many spaces after hellow
+after = $(with_space)there
+
+nullstring = space = $(nullstring) #makes a variable with 1 spaece
+
 all:
-	echo hi
-	echo $(one)
-	echo $(two)
-.PHONY: clean
-	
+	echo "$(after)"
+	echo start"$(space)"end
