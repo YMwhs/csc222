@@ -1,9 +1,3 @@
-all: one two three #targets
-one:
-	touch one
-two:
-	touch two
-three: 
-	touch three
-clean:
-	rm -f one two three
+# prints information about .c files
+print: $(wildcard *.c)
+	ls -la $?
